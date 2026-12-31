@@ -53,7 +53,7 @@ export default function HomePage({ onAddToCart, onProductClick }: HomePageProps)
               onClick={() => onProductClick(featuredProduct)}
             >
               <img
-                src="/C:/Users/raviiiiiiii/.gemini/antigravity/brain/f1bfcd82-c38d-4130-9855-a56adb03bd88/aeru_hero_can_orange_1772704993800.png"
+                src="/images/hero.webp"
                 alt="AERU Citrus Veil"
                 className="w-[300px] md:w-[450px] drop-shadow-[0_50px_100px_rgba(0,0,0,0.1)] group-hover:scale-105 transition-transform duration-700"
               />
@@ -82,7 +82,7 @@ export default function HomePage({ onAddToCart, onProductClick }: HomePageProps)
           <div className="bento-grid h-[800px] lg:h-[1000px]">
             <div className="col-span-4 lg:col-span-2 row-span-2 relative overflow-hidden group">
               <img
-                src="/C:/Users/raviiiiiiii/.gemini/antigravity/brain/f1bfcd82-c38d-4130-9855-a56adb03bd88/aeru_bento_street_poster_1772705035379.png"
+                src="/images/billboard.webp"
                 className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 scale-110 group-hover:scale-100"
                 alt="Street Poster"
               />
@@ -97,7 +97,7 @@ export default function HomePage({ onAddToCart, onProductClick }: HomePageProps)
 
             <div className="col-span-2 lg:col-span-1 row-span-2 relative overflow-hidden group">
               <img
-                src="/C:/Users/raviiiiiiii/.gemini/antigravity/brain/f1bfcd82-c38d-4130-9855-a56adb03bd88/aeru_bento_vending_machine_1772705009334.png"
+                src="/images/lifestyle.webp"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                 alt="Vending Machine"
               />
